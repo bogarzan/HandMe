@@ -1,0 +1,57 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# .NET / NuGet / EF Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nuget.props
+*.nuget.targets
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+coverage*.xml
+coverage*.json
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# OS / Drive temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# Node / frontend (for later slices)
+node_modules/
+dist/
+.next/
