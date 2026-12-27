@@ -1,3 +1,4 @@
+using HandMe.Api.Endpoints;
 using HandMe.Infrastructure;
 using HandMe.Infrastructure.Persistence;
 using Npgsql;
@@ -43,9 +44,13 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
+if (!app.Environment.IsDevelopment())
+{
+    app.UseHttpsRedirection();
+}
 
 app.MapHealthChecks("/health");
+app.MapListingsEndpoints();
 
 app.MapGet("/", (ILogger<Program> logger) =>
 {

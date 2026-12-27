@@ -3,4 +3,7 @@
     <Project Path="src/HandMe.Api/HandMe.Api.csproj" />
     <Project Path="src/HandMe.Infrastructure/HandMe.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HandMe.Tests/HandMe.Tests.csproj" />
+  </Folder>
 </Solution>
