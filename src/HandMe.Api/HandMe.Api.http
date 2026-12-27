@@ -1,0 +1,6 @@
+@HandMe.Api_HostAddress = http://localhost:5076
+
+GET {{HandMe.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

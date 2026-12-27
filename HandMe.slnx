@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HandMe.Api/HandMe.Api.csproj" />
+    <Project Path="src/HandMe.Infrastructure/HandMe.Infrastructure.csproj" />
+  </Folder>
+</Solution>

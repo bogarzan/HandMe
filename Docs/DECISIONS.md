@@ -14,3 +14,8 @@
 - **Status:** Accepted
 - **Decision:** Configure Gemini CLI (`0.74.1`) in Rider's Air/ACP flow via `gemini.cmd --acp`, with `GEMINI_API_KEY` supplied through the environment.
 - **Rationale:** Allows direct, reviewable edits to `Docs/*.md` inside Rider without copy-pasting from external chats.
+
+## ADR-004: React + TypeScript (Vite) Frontend
+- **Status:** Accepted
+- **Decision:** Build the frontend as a Vite + React + TypeScript single-page application calling the ASP.NET Core Web API directly.
+- **Rationale:** Keeps backend logic strictly inside ASP.NET Core (clear API, auth, CORS, and OpenTelemetry boundaries) while covering widely used frontend tooling without adding a second server layer like Next.js.
